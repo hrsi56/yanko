@@ -75,6 +75,33 @@ main {
   text-align: center;
 }
 
+.activation {
+  display: grid;
+  place-self: start center;
+  gap: 0.8rem;
+  box-sizing: border-box;
+  width: min(32rem, calc(100% - 2rem));
+  margin-block-start: clamp(2rem, 12vh, 6rem);
+  padding: clamp(1rem, 4vw, 1.8rem);
+  border: 1px solid #c9d4e2;
+  border-radius: 0.6rem;
+  background: #fff;
+}
+
+.activation input {
+  min-width: 0;
+  padding: 0.7rem;
+  border: 1px solid #6a7f98;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+.activation button {
+  justify-self: start;
+  color: #f7faff;
+  background: #142236;
+}
+
 iframe {
   inline-size: 100%;
   block-size: 100%;
