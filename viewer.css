@@ -1,0 +1,83 @@
+:root {
+  font-family: Arial, "Segoe UI", sans-serif;
+  color: #142236;
+  background: #f0f3f7;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  block-size: 100vh;
+  block-size: 100dvh;
+  margin: 0;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  padding: 0.85rem clamp(0.85rem, 3vw, 2rem);
+  color: #f7faff;
+  background: #142236;
+}
+
+.heading h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.35;
+}
+
+.heading p {
+  margin: 0.2rem 0 0;
+  color: #ccd7e7;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.control {
+  display: inline-flex;
+  box-sizing: border-box;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding-inline: 0.8rem;
+  border: 1px solid #6a7f98;
+  border-radius: 0.4rem;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+[hidden] {
+  display: none;
+}
+
+.control:hover {
+  background: #273b54;
+}
+
+.control:focus-visible {
+  outline: 2px solid #a9d6ff;
+  outline-offset: 2px;
+}
+
+main {
+  display: grid;
+  min-block-size: 0;
+}
+
+.waiting {
+  place-self: center;
+  margin: 1rem;
+  text-align: center;
+}
+
+iframe {
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+  background: #fff;
+}
